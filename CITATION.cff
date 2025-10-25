@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Project-Behavioral-Cloning for Autonomous driving"
+title: "Project-Behavioral-Cloning"
+version: 1.0.0
+doi: 10.5281/zenodo.1234567   # optional if linked to Zenodo
+date-released: 2025-10-25
+authors:
+  - family-names: Vishnoi
+    given-names: Nitin
+    affiliation: ""
+    orcid: "https://orcid.org/0009-0000-5871-9307"
+repository-code: "https://github.com/nitvishnoi/Project-Behavioral-Cloning/"
+keywords:
+  - AI
+  - Embedded Systems
+  - Autonomous Driving
+  - Behavioral cloning 
+license: MIT
+abstract: "This repository contains the source code and datasets for [Project-Behavioral-Cloning]."
